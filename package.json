@@ -1,0 +1,24 @@
+{
+  "name": "wb19-high-frequency-monitor",
+  "version": "1.0.0",
+  "description": "高频模拟交易数据监控服务",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd shared && npm install && cd ../ingestion-service && npm install && cd ../calculation-engine && npm install && cd ../storage-service && npm install && cd ../dashboard && npm install && cd ../simulator && npm install",
+    "build:shared": "cd shared && npm run build",
+    "start:ingestion": "cd ingestion-service && npm run dev",
+    "start:calculation": "cd calculation-engine && npm run dev",
+    "start:storage": "cd storage-service && npm run dev",
+    "start:dashboard": "cd dashboard && npm start",
+    "start:simulator": "cd simulator && npm run dev",
+    "dev:ingestion": "cd ingestion-service && npm run dev",
+    "dev:calculation": "cd calculation-engine && npm run dev",
+    "dev:storage": "cd storage-service && npm run dev",
+    "dev:dashboard": "cd dashboard && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.4.5",
+    "@types/node": "^20.12.7"
+  }
+}

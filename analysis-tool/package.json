@@ -1,0 +1,21 @@
+{
+  "name": "analysis-tool",
+  "version": "1.0.0",
+  "description": "黑天鹅事件数据分析工具",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "analyze": "ts-node -r tsconfig-paths/register src/index.ts",
+    "start": "ts-node -r tsconfig-paths/register src/index.ts"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "redis": "^4.6.13"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5",
+    "tsconfig-paths": "^4.2.0"
+  }
+}
